@@ -1,3 +1,4 @@
 Versión 1.0 - Proyecto base
 Función: Sistema de login
 Función: Panel de estadísticas ULTRA (Versión Javi)
+Función: Panel de estadísticas PRO (Versión Compi)
